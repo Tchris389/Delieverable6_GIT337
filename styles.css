@@ -166,6 +166,20 @@ summary {
     filter:brightness(1.1);
 }
 /* TODO: create and trigger one short, finite keyframe animation. */
+@keyframes statusReveal{
+    from{
+        opacity:0;
+        transform:translateY(.5rem);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+details[open] .confirmation{
+    animation:statusReveal .3s ease;
+}
 /* TODO: add a tested reduced-motion strategy that preserves all feedback. */
 footer { 
   padding-block:2rem; 
