@@ -118,6 +118,29 @@ body {
   color:#444; 
 }
 /* TODO: visible input focus and persistent selected state that is not color-only. */
+.choice-help:active{
+  background-color: red;
+  margin: 2rem;
+  padding: 2rem;
+}
+.choice input:checked + label{
+    border: .2rem solid var(--brand);
+    background-color:#fbe6ed;
+}
+.choice input:focus-visible + label{
+    outline:3px solid var(--focus);
+    outline-offset:4px;
+}
+details[open] summary{
+    color:var(--brand);
+}
+details[open] summary::after{
+    content:" (Open)";
+}
+.confirmation{
+    border-left:.4rem solid green;
+    background:#eef9ee;
+}
 summary { 
   cursor:pointer; font-weight:700; 
 }
