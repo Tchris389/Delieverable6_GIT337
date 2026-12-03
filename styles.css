@@ -54,11 +54,39 @@ body {
   display:inline-block; 
   padding:.75rem 1rem; 
   /* TODO: default action surface. */ 
+
 }
 .action::after { 
   /* TODO: decorative pseudo-element with empty content. */ 
+  content:" →";
+    font-weight:700;
 }
 /* TODO: action hover, focus-visible, and active states with explicit transitions. */
+.action{
+    display:inline-block;
+    padding:.75rem 1rem;
+    background:var(--brand);
+    color:white;
+    text-decoration:none;
+    border-radius:.4rem;
+
+    transition:
+        background-color .2s ease,
+        transform .2s ease;
+}
+.action:hover{
+    background-color:#0077b6;
+    transform:translateY(-2px);
+    filter:brightness(1.1);
+}
+
+.action:active{
+    transform:scale(.98);
+}
+.action:focus-visible{
+  border: red;
+  border-radius: 10rem;
+}
 .choices { 
   margin:0; 
   padding:0; 
